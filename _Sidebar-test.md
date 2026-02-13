@@ -1,1 +1,1 @@
-# test [MK Site](www.mediakind.com)
+[MK Site](www.mediakind.com)
